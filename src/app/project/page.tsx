@@ -17,7 +17,7 @@ const fleet = [
     id: 1,
     icon: faTruckMoving,
     title: "Tractor Head (Prime Mover)",
-    units: 3,
+    units: 10,
     description:
       "6×4 heavy-duty prime movers paired with ISO-standard container chassis. Handles both 20 ft (1×20) and 40 ft (1×40) dry van containers for port-to-door and inter-depot runs across the Philippines.",
     capacity: "28–30 tons (40 ft) · 20–25 tons (20 ft)",
@@ -95,7 +95,7 @@ export default function FleetPage() {
         </h1>
         <p className="max-w-2xl text-text-secondary text-lg mt-6">
           From small provincial deliveries to full container hauls, our fleet of{" "}
-          <span className="font-semibold text-text-primary">8 units</span> is
+          <span className="font-semibold text-text-primary">15 units</span> is
           built to handle the logistics demands of modern Philippine businesses.
         </p>
       </section>

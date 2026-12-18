@@ -16,7 +16,7 @@ const fleet = [
   {
     icon: faTruckMoving,
     title: "Tractor Head (Prime Mover)",
-    units: 3,
+    units: 10,
     description:
       "6×4 heavy-duty prime movers paired with ISO-standard container chassis. Handles both 20 ft and 40 ft dry van containers for port-to-door and inter-depot runs across the Philippines.",
     capacity: "28–30 tons (40 ft) · 20–25 tons (20 ft)",
